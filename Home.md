@@ -1,1 +1,1 @@
-Welcome to the QA_Automation_hub wiki!
+[Allure Report](https://harsh-valecha.github.io/QA_Automation_hub/)
